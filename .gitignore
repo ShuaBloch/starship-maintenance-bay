@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java builds
+target/
+build/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
